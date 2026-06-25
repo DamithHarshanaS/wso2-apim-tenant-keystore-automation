@@ -43,8 +43,8 @@ For a given tenant, the script:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/DamithHarshanaS/tenant-keystore-automation.git
-   cd tenant-keystore-automation
+   git clone https://github.com/DamithHarshanaS/wso2-apim-tenant-keystore-automation.git
+   cd wso2-apim-tenant-keystore-automation
    ```
 
 2. Open `rotate-tenant-keystore.sh` and fill in the placeholder inputs at the top:
